@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causal_decomposition_python_original"
+version = "2.0.0"
+description = "Causal decomposition (Yang, Peng & Huang, Nat Commun 2018) in Python, identical to the published MATLAB code at the IMF level"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "GPL-3.0-only"
+license-files = ["LICENSE", "NOTICE.md"]
+authors = [{name = "Albert C. Yang"}]
+dependencies = ["numpy>=1.22", "scipy>=1.8", "numba>=0.57"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.5"]
+
+[project.urls]
+Repository = "https://github.com/accyang/causal-decomposition-analysis"
+Paper = "https://www.nature.com/articles/s41467-018-05845-7"
+
+[project.scripts]
+causal_decomposition_python_original = "causaldecomp.cli:main"
+causaldecomp = "causaldecomp.cli:main"
+
+[tool.setuptools]
+packages = ["causaldecomp"]
+
+[tool.setuptools.package-data]
+causaldecomp = ["fixtures/*.mat", "fixtures/*.npz"]

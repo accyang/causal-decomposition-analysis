@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Causal decomposition analysis"
+version: 2.0.0
+type: software
+authors:
+  - family-names: Yang
+    given-names: Albert C.
+repository-code: "https://github.com/accyang/causal-decomposition-analysis"
+license: GPL-3.0-only
+preferred-citation:
+  type: article
+  title: "Causal decomposition in the mutual causation system"
+  authors:
+    - family-names: Yang
+      given-names: Albert C.
+    - family-names: Peng
+      given-names: Chung-Kang
+    - family-names: Huang
+      given-names: Norden E.
+  journal: "Nature Communications"
+  volume: 9
+  start: 3378
+  year: 2018
+  doi: "10.1038/s41467-018-05845-7"
