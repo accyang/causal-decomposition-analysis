@@ -4,6 +4,8 @@ Code for the causal decomposition method of
 
 > Yang, A. C., Peng, C.-K. & Huang, N. E. Causal decomposition in the mutual causation system. *Nature Communications* **9**, 3378 (2018). https://www.nature.com/articles/s41467-018-05845-7
 
+Web page of the tool: <https://precisionpsychiatry.org/tools/causal-decomposition/> (Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung University and Taipei Veterans General Hospital)
+
 **Version 2.0 runs in MATLAB and in Python, and the two give the same numbers.** The intrinsic mode functions that the Python package computes are identical to MATLAB's to the last bit; everything computed from them agrees to rounding (1e-13 or better). Each side can check this on your machine with one command.
 
 中文說明：[README.zh-TW.md](README.zh-TW.md)
